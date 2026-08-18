@@ -3,12 +3,12 @@
 
 <!-- Typing SVG Title -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=36&pause=1000&color=9B5DE5&center=true&vCenter=true&width=500&lines=hi%2C+i'm+Pxsl;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=36&pause=1000&color=9B5DE5&center=true&vCenter=true&width=500&lines=hi%2C+i'm+FlapBirdMC;" alt="Typing SVG" />
 </a>
 
 <!-- Description -->
-<h3>⚡ I do coding for fun, and I guess you could say I'm 'full stack'.</h3>
-<p>🛠️ I like making and modding games, creating multitools, experimenting with cybersecurity, and more.</p>
+<h3>⚡ I do coding for fun, and you could say I'm really cool.</h3>
+<p>🛠️ I like making and modding games, creating multitools, experimenting with stuff, and more.</p>
 
 <h3 align="center">here are some languages i use:</h3>  
 <p align="center">  
@@ -31,12 +31,6 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>  
   </a>  
 </p>  
-
-<!-- GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=PxslGames&show_icons=true&theme=material-palenight" alt="GitHub stats" />
-
-<!-- Top Langs -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PxslGames&layout=compact&theme=material-palenight" alt="Top Languages" />
 
 <!-- Divider -->
 <hr style="width:60%; border:1px solid #9B5DE5;">
